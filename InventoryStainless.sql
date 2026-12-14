@@ -26,7 +26,7 @@
 -- 'Hollow', 75, 'Batang', 65000, 85000);
 --GO
 
- SELECT * FROM Barang;
+ --SELECT * FROM Barang;
 
 -- SELECT
 --    TABLE_CATALOG,
