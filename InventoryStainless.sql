@@ -1,8 +1,8 @@
 --CREATE DATABASE InventoryStainless;
 --GO 
 
---USE InventoryStainless;
---GO
+USE InventoryStainless;
+GO
 
 --CREATE TABLE dbo.Barang (
 --    KodeBarang VARCHAR(10) PRIMARY KEY,
@@ -26,7 +26,7 @@
 -- 'Hollow', 75, 'Batang', 65000, 85000);
 --GO
 
- --SELECT * FROM Barang;
+ SELECT * FROM Barang;
 
 -- SELECT
 --    TABLE_CATALOG,
